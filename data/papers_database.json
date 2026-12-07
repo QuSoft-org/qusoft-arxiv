@@ -1,7 +1,51 @@
 {
- "last_updated": "2026-12-06T13:42:40",
- "total_papers": 498,
+ "last_updated": "2026-12-07T15:25:53",
+ "total_papers": 499,
  "papers": [
+  {
+   "id": "2612.07952v1",
+   "link": "https://arxiv.org/abs/2612.07952",
+   "title": "Efficient pretty good measurements",
+   "authors": [
+    {
+     "name": "Maxwell West",
+     "person": null
+    },
+    {
+     "name": "Vladyslav Visnevskyi",
+     "person": null
+    },
+    {
+     "name": "Dmitry Grinko",
+     "person": "Dmitry Grinko"
+    },
+    {
+     "name": "Martin Larocca",
+     "person": null
+    }
+   ],
+   "qusoft_authors": [
+    "Dmitry Grinko"
+   ],
+   "submitted": "2026-12-04 18:47:10",
+   "revision": "2026-12-04 18:47:10",
+   "categories": [
+    "quant-ph"
+   ],
+   "abstract": "Optimally discriminating elements of a known set of states is a central problem in quantum information theory. When the target set of states is uniformly distributed over the orbit of a compact group acting on a reference state, the so-called pretty good measurement (PGM) is sample-complexity optimal for this task. Unfortunately, it is not known how to efficiently implement the PGM in general, nor in many cases of interest. Here we develop a new approach to implementing the PGM, showing that it may be simulated via a short sequence of weak measurements, combined with some classical post-processing. As two applications of our framework we give the first efficient implementation of Keyl's measurement for mixed state tomography, and the first efficient implementation of sample-optimal pure fermionic Gaussian state tomography.",
+   "pdf_url": "https://arxiv.org/pdf/2612.07952v1",
+   "added": "2026-12-07",
+   "page_people": [
+    [
+     "Dmitry Grinko",
+     "Postdocs",
+     "active",
+     "",
+     "dmitry_grinko.jpg",
+     9755
+    ]
+   ]
+  },
   {
    "id": "2612.02413v1",
    "link": "https://arxiv.org/abs/2612.02413",
