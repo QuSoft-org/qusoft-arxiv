@@ -1,7 +1,65 @@
 {
- "last_updated": "2026-12-07T15:25:53",
- "total_papers": 499,
+ "last_updated": "2026-12-08T15:48:17",
+ "total_papers": 500,
  "papers": [
+  {
+   "id": "2612.11020v1",
+   "link": "https://arxiv.org/abs/2612.11020",
+   "title": "Fault-tolerant quantum simulation of diatomic molecule--surface reactive scattering on fitted potential energy surfaces",
+   "authors": [
+    {
+     "name": "Yingjian Liu",
+     "person": null
+    },
+    {
+     "name": "César Feniou",
+     "person": "César Feniou"
+    },
+    {
+     "name": "Emiel Koridon",
+     "person": null
+    },
+    {
+     "name": "Jordi Tura",
+     "person": null
+    },
+    {
+     "name": "Stefano Polla",
+     "person": "Stefano Polla"
+    }
+   ],
+   "qusoft_authors": [
+    "César Feniou",
+    "Stefano Polla"
+   ],
+   "submitted": "2026-12-07 13:08:44",
+   "revision": "2026-12-07 13:08:44",
+   "categories": [
+    "quant-ph",
+    "physics.chem-ph"
+   ],
+   "abstract": "We present an end-to-end quantum algorithm with explicit fault-tolerant resource estimates for simulating the full six-dimensional nuclear dynamics of a diatomic molecule scattering from a metal surface on a classically fitted potential energy surface. Its central component is a quantum circuit that coherently evaluates the corrugation-reducing procedure (CRP) interpolant, an established representation of molecule--surface potentials, with a Toffoli count that scales polynomially with the number of qubits per spatial dimension. The first-quantized encoding thus retains its exponential compression, with a qubit count logarithmic in the grid size. For the benchmark H$_2$/Cu(111) system, exact gate-level simulation shows that the compiled circuit reproduces the floating-point evaluation of the tabulated CRP surface within the 43 meV chemical-accuracy scale at all tested configurations, and the circuit requires fewer than 2,000 peak logical qubits, $1.8 \\times 10^5$ Toffoli gates per time step, and about $1.1 \\times 10^9$ Toffoli gates per propagation shot. Our work opens the possibility of simulating nuclear quantum dynamics on realistic fitted potentials in higher-dimensional regimes inaccessible to conventional wave-packet methods, extending fault-tolerant quantum simulation of chemistry beyond electronic structure.",
+   "pdf_url": "https://arxiv.org/pdf/2612.11020v1",
+   "added": "2026-12-08",
+   "page_people": [
+    [
+     "César Feniou",
+     "Postdocs",
+     "active",
+     "",
+     "cesar_feniou.jpg",
+     70240
+    ],
+    [
+     "Stefano Polla",
+     "Senior Researchers",
+     "active",
+     "",
+     "stefano_polla.jpg",
+     99720
+    ]
+   ]
+  },
   {
    "id": "2612.07952v1",
    "link": "https://arxiv.org/abs/2612.07952",

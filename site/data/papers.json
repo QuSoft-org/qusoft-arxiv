@@ -1,5 +1,44 @@
 [
  {
+  "id": "2612.11020v1",
+  "link": "https://arxiv.org/abs/2612.11020",
+  "source": "arxiv",
+  "title": "Fault-tolerant quantum simulation of diatomic molecule--surface reactive scattering on fitted potential energy surfaces",
+  "authors": [
+   [
+    "Yingjian Liu",
+    null
+   ],
+   [
+    "César Feniou",
+    "César Feniou"
+   ],
+   [
+    "Emiel Koridon",
+    null
+   ],
+   [
+    "Jordi Tura",
+    null
+   ],
+   [
+    "Stefano Polla",
+    "Stefano Polla"
+   ]
+  ],
+  "date": "2026-12-07",
+  "added": "2026-12-08",
+  "categories": [
+   "quant-ph",
+   "physics.chem-ph"
+  ],
+  "abstract": "We present an end-to-end quantum algorithm with explicit fault-tolerant resource estimates for simulating the full six-dimensional nuclear dynamics of a diatomic molecule scattering from a metal surface on a classically fitted potential energy surface. Its central component is a quantum circuit that coherently evaluates the corrugation-reducing procedure (CRP) interpolant, an established representation of molecule--surface potentials, with a Toffoli count that scales polynomially with the number of qubits per spatial dimension. The first-quantized encoding thus retains its exponential compression, with a qubit count logarithmic in the grid size. For the benchmark H$_2$/Cu(111) system, exact gate-level simulation shows that the compiled circuit reproduces the floating-point evaluation of the tabulated CRP surface within the 43 meV chemical-accuracy scale at all tested configurations, and the circuit requires fewer than 2,000 peak logical qubits, $1.8 \\times 10^5$ Toffoli gates per time step, and about $1.1 \\times 10^9$ Toffoli gates per propagation shot. Our work opens the possibility of simulating nuclear quantum dynamics on realistic fitted potentials in higher-dimensional regimes inaccessible to conventional wave-packet methods, extending fault-tolerant quantum simulation of chemistry beyond electronic structure.",
+  "line": null,
+  "topics": [],
+  "summary": null,
+  "page": true
+ },
+ {
   "id": "2612.07952v1",
   "link": "https://arxiv.org/abs/2612.07952",
   "source": "arxiv",
