@@ -2376,5 +2376,26 @@
   "found": "2026-12-11",
   "status": "to check",
   "maybe_someone_else": false
+ },
+ "eccc-2026-371": {
+  "id": "eccc-2026-371",
+  "source": "eccc",
+  "title": "Additive Combinatorics and Quantum Information Theory",
+  "authors": [
+   "Jop Briet",
+   "Davi Castro-Silva",
+   "Arkopal Dutt",
+   "Tom Gur"
+  ],
+  "date": "2026-12-11",
+  "link": "https://eccc.weizmann.ac.il/report/2026/371",
+  "pdf": "https://eccc.weizmann.ac.il/report/2026/371/download/",
+  "abstract": "In recent years, deep connections have emerged between quantum information theory and additive combinatorics, yielding new algorithms and mathematical insights in both fields. We survey these bidirectional connections, highlighting the interplay of structural theorems and higher-order Fourier analysis with quantum testing and learning, average-case complexity, de-quantization, and structure-versus-randomness decompositions.",
+  "people": [
+   "Jop Briët"
+  ],
+  "found": "2026-12-12",
+  "status": "PDF doesn't name QuSoft",
+  "maybe_someone_else": false
  }
 }
