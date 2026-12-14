@@ -2397,5 +2397,29 @@
   "found": "2026-12-12",
   "status": "PDF doesn't name QuSoft",
   "maybe_someone_else": false
+ },
+ "chemrxiv-15013843": {
+  "id": "chemrxiv-15013843",
+  "source": "chemrxiv",
+  "title": "Driving Closed-Loop Photooxidative Transformations Using Efficient Thiazolothiazole Photocatalysts",
+  "authors": [
+   "Thomas S. Perrell",
+   "Andrew R. Brotherton",
+   "Sarah Buchanan",
+   "Gabriela Martinez Ramirez",
+   "T. Christian Grattan",
+   "James M. Hanna",
+   "Michael G. Walter"
+  ],
+  "date": "2026-12-13",
+  "link": "https://doi.org/10.26434/chemrxiv.15013843/v1",
+  "pdf": null,
+  "abstract": "Thiazolo(5,4-d)thiazole (TTz) organic derivatives are attractive materials for photochemical applications due to their low-cost, single-reaction-step syntheses, non-halogenated, and high photochemically stable TTz heterobicyclic core. There is a strong effort to expand and develop new photochemically active materials as organic photoredox catalysts to expand the number of available photocatalyst tools, potentially opening new synthetic pathways. Here we demonstrate the ability of a series of highly fluorescent ( Φ F = 0.58 – 0.99) dipyridinium TTz 2+ photocatalysts to drive the formal addition of potassium organoborates (alkyl-BF 3 K) to imines with excellent efficiencies (isolated yields ~90%), surprisingly low catalyst loading (0.05-0.2 mol%), and with high photocatalyst turnover numbers (TON max = 753). This represents a >43% product yield improvement compared to the existing iridium complex reported to drive this closed-loop reaction with remarkably lower catalyst loading (~0.2 mol%). We explore photocatalyst stability, reaction rates via GC-MS, and the ability to photocatalyze a variety of alkyl/benzyl-BF 3 K imine coupling reactions. The dipyridinium TTz 2+ exhibits a large excited-state redox potential ( E * red = +2.25 to +2.33 V vs. SCE) and can therefore photooxidize the alkyl-BF 3 K and initiate the imine alkylation reactions. We also show that TTz 2+ photochemical reactivity can be extended to drive a decarboxylative fluorination and dehydrogenative lactonization with promising yields. Given the desirable properties of these TTz fluorophores, such as their robustness, versatility, and ease of preparation, developing the TTz platform for photoredox catalysis is a valuable addition to the field of organic photocatalysis. In addition to improving upon the yields and selectivity of currently studied transformations, TTz photocatalysts may enable unexplored organic transformations.",
+  "people": [
+   "Michael Walter"
+  ],
+  "found": "2026-12-14",
+  "status": "to check",
+  "maybe_someone_else": false
  }
 }
