@@ -1,5 +1,35 @@
 [
  {
+  "id": "2612.20382v1",
+  "link": "https://arxiv.org/abs/2612.20382",
+  "source": "arxiv",
+  "title": "Exponential gaps and adaptivity--magic tradeoffs in distinguishing magic-free states",
+  "authors": [
+   [
+    "Guoding Liu",
+    null
+   ],
+   [
+    "Jonas Helsen",
+    "Jonas Helsen"
+   ],
+   [
+    "Ludovico Lami",
+    "Ludovico Lami"
+   ]
+  ],
+  "date": "2026-12-13",
+  "added": "2026-12-16",
+  "categories": [
+   "quant-ph"
+  ],
+  "abstract": "Distinguishing quantum states can require resources such as entanglement or magic, even when preparing these states does not. For magic, this separation has thus far been qualitative, and it is unclear how much magic is needed to distinguish magic-free states. Here we study whether magic-free states can require an extensive amount of magic to distinguish, and how adaptivity affects this requirement. To answer these questions, we construct two orthogonal $n$-qubit mixed stabilizer states that are perfectly distinguishable by unrestricted measurements, yet have distinguishability $\\exp[-Θ(n)]$ under arbitrary adaptive stabilizer operations. The key ingredient is representing an adaptive stabilizer measurement as a tree and showing that distinguishability reliably shrinks when moving from two nodes to their parent. Using the robustness of magic, we also show that $Θ(n)$ $T$ gates are both necessary and sufficient for constant distinguishability in Clifford+$T$ circuits, using both adaptive and non-adaptive stabilizer measurements. Extending this construction yields a single family of orthogonal mixed stabilizer states that exponentially separates non-adaptive stabilizer, adaptive stabilizer, and unrestricted quantum measurements. In suitable regimes, this family exhibits an explicit adaptivity--magic tradeoff. Non-adaptive Clifford+$T$ circuits require a linear number of $T$ gates for constant distinguishability, whereas adaptive Clifford+$T$ circuits with only one mid-circuit measurement reduce the optimal $T$-gate cost to sublinear in $n$. Our results naturally enable using magic-free encoding states to certify extensive magic resources. Combining our two-state encoding with classical error-correcting codes yields a set of $2^{Θ(n)}$ mixed stabilizer states whose pairwise distinguishability under adaptive stabilizer operations is only exponentially small.",
+  "line": null,
+  "topics": [],
+  "summary": null,
+  "page": true
+ },
+ {
   "id": "2612.19024v1",
   "link": "https://arxiv.org/abs/2612.19024",
   "source": "arxiv",
