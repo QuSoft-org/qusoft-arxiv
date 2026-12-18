@@ -1,5 +1,39 @@
 [
  {
+  "id": "2612.27300v1",
+  "link": "https://arxiv.org/abs/2612.27300",
+  "source": "arxiv",
+  "title": "EquaCert: Verifying Completeness Results for Quantum Circuits in Agda",
+  "authors": [
+   [
+    "Xiaoning Bian",
+    null
+   ],
+   [
+    "Sarah Meng Li",
+    "Sarah Meng Li"
+   ],
+   [
+    "John van de Wetering",
+    "John van de Wetering"
+   ],
+   [
+    "Yuan Feng",
+    null
+   ]
+  ],
+  "date": "2026-12-16",
+  "added": "2026-12-18",
+  "categories": [
+   "quant-ph"
+  ],
+  "abstract": "A set of circuit equations is complete if every equation between circuits with the same semantics follows from it, and minimal if no equation can be derived from the others. Proofs of these properties involve long case analyses that can span hundreds of pages, making the details hard to check by hand. To address this, we extend an existing Agda library into EquaCert, a framework that divides the work between humans and machines. Humans set up shared definitions of circuits, matrix semantics, and group presentations. LLM coding agents then state each paper's main theorem over these definitions and write the proofs following the papers' arguments, and Agda checks them. A human therefore need only compare each formalization's equations, gate semantics, and theorem statement with those of the paper. Using EquaCert, we check the main results of sixteen papers, fifteen on completeness and one on minimality. These results cover discrete gate sets such as Clifford, Clifford+T, and Toffoli-Hadamard, on qubits or qudits of every odd prime dimension. We verify fourteen of them and fix mathematical errors we find in the remaining two. We demonstrate EquaCert's ability to help prove new results by presenting a new complete equational theory: seven equations that are complete for four-bit reversible circuits over the gate set {X, CX, CCX}. We expect EquaCert to help with other open completeness problems, especially for quantum circuits in higher dimensions. To further promote adoptability, we also provide a Lean version of EquaCert, with its theorems stated over Mathlib's standard definitions.",
+  "line": null,
+  "topics": [],
+  "summary": null,
+  "page": true
+ },
+ {
   "id": "2612.25434v1",
   "link": "https://arxiv.org/abs/2612.25434",
   "source": "arxiv",
