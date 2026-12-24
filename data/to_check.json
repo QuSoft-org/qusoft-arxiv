@@ -2421,5 +2421,24 @@
   "found": "2026-12-14",
   "status": "to check",
   "maybe_someone_else": false
+ },
+ "chemrxiv-15014876": {
+  "id": "chemrxiv-15014876",
+  "source": "chemrxiv",
+  "title": "CoGEF, EFEI and Newton Trajectories: The Role of Boundary Conditions in Mechanochemistry",
+  "authors": [
+   "Wafa Maftuhin",
+   "Michael Walter"
+  ],
+  "date": "2026-12-24",
+  "link": "https://doi.org/10.26434/chemrxiv.15014876/v1",
+  "pdf": null,
+  "abstract": "Mechanochemical calculations either use constrained geometries or include external forces explicitly, the latter being equivalent to a specific Newton trajectory. These two approaches correspond to the limits of very stiff and very soft cantilevers in atomic force spectroscopy experiments, respectively. We compare them using analytic potentials coupled to an elastic environment. Both follow the same trajectories on the potential energy surface but under different boundary conditions, and they become equivalent only in the limit of soft environments. In both cases, the elastic energy is released suddenly once the force suffices to break a bond. In experiments, thermal fluctuations assist this process, so that the measured rupture forces are lower than the maximum force a bond can withstand. The model predictions are illustrated by density functional theory calculations for difluorenylsuccinonitrile under external force.",
+  "people": [
+   "Michael Walter"
+  ],
+  "found": "2026-12-24",
+  "status": "to check",
+  "maybe_someone_else": false
  }
 }
