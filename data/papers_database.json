@@ -1,7 +1,43 @@
 {
- "last_updated": "2026-12-28T13:39:50",
- "total_papers": 504,
+ "last_updated": "2026-12-29T13:01:23",
+ "total_papers": 505,
  "papers": [
+  {
+   "id": "2612.45088v1",
+   "link": "https://arxiv.org/abs/2612.45088",
+   "title": "Exact transducers from approximate unitaries with an application to the quantum Fourier transform",
+   "authors": [
+    {
+     "name": "Chris de Hart",
+     "person": null
+    },
+    {
+     "name": "Stacey Jeffery",
+     "person": "Stacey Jeffery"
+    }
+   ],
+   "qusoft_authors": [
+    "Stacey Jeffery"
+   ],
+   "submitted": "2026-12-28 16:15:02",
+   "revision": "2026-12-28 16:15:02",
+   "categories": [
+    "quant-ph"
+   ],
+   "abstract": "Transducers are a model of quantum computation that can sometimes represent bounded-error quantum computations exactly. An advantage of this is that approximate computations often require fewer resources than exact ones, or even ones with smaller error, and exact representations of these objects allow many of them to be combined into a single computation without errors adding up. We show how, given an approximate implementation of any unitary $U$, as well as the ability to copy the states $\\{U|a\\rangle\\}_a$ where $\\{|a\\rangle\\}_a$ is the computational basis, we can get an exact transducer for $U$. We apply this to get an exact transducer for the quantum Fourier transform ${\\sf QFT}_q$ over a cyclic group of any order $q$ whose complexity is asymptotically the same as any approximate implementation of ${\\sf QFT}_q$. For example, for $q=2^n$, the best exact implementation of ${\\sf QFT}_q$ uses $O({\\bf M}(n))$ gates, where ${\\bf M}(n)$ is the complexity of multiplying two $n$-bit integers; our exact transducer has complexity $O(\\frac{n}{\\log n}{\\bf M}(\\log n))$, or even $O(n)$ if a recently claimed linear time approximation for ${\\sf QFT}_{2^n}$ can be verified. An exact transducer is not the same as an exact circuit for ${\\sf QFT}_q$, but we would posit that for most purposes, it is just as good.",
+   "pdf_url": "https://arxiv.org/pdf/2612.45088v1",
+   "added": "2026-12-29",
+   "page_people": [
+    [
+     "Stacey Jeffery",
+     "Senior Researchers",
+     "active",
+     "",
+     "stacey_jeffery.jpg",
+     65717
+    ]
+   ]
+  },
   {
    "id": "2612.27300v1",
    "link": "https://arxiv.org/abs/2612.27300",
