@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T12:24",
- "papers": 505,
+ "updated": "2026-12-31T12:43",
+ "papers": 506,
  "people": 111,
  "alumni": 50,
  "first_year": 2015,
@@ -84,9 +84,9 @@
   },
   {
    "year": 2026,
-   "papers": 73,
+   "papers": 74,
    "contributors": 59,
-   "together": 47,
+   "together": 48,
    "with_alumni": 16
   }
  ]
