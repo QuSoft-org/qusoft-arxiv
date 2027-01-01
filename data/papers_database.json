@@ -1,7 +1,116 @@
 {
- "last_updated": "2026-12-31T12:43:54",
- "total_papers": 506,
+ "last_updated": "2027-01-01T13:20:05",
+ "total_papers": 508,
  "papers": [
+  {
+   "id": "2612.51182v1",
+   "link": "https://arxiv.org/abs/2612.51182",
+   "title": "Asymptotically optimal sequential unitary transposition",
+   "authors": [
+    {
+     "name": "Dmitry Grinko",
+     "person": "Dmitry Grinko"
+    },
+    {
+     "name": "Seiseki Akibue",
+     "person": null
+    },
+    {
+     "name": "Michał Studziński",
+     "person": null
+    },
+    {
+     "name": "Satoshi Yoshida",
+     "person": null
+    },
+    {
+     "name": "Mio Murao",
+     "person": null
+    },
+    {
+     "name": "Maris Ozols",
+     "person": "Maris Ozols"
+    }
+   ],
+   "qusoft_authors": [
+    "Dmitry Grinko",
+    "Maris Ozols"
+   ],
+   "submitted": "2026-12-31 18:57:09",
+   "revision": "2026-12-31 18:57:09",
+   "categories": [
+    "quant-ph"
+   ],
+   "abstract": "How many forward queries to an unknown $d$-dimensional unitary are needed to implement its transpose? We prove that exact deterministic transposition requires $(1/4+o(1))d\\ln d$ sequential queries. Resetting all auxiliary registers raises the minimum to $(1/2+o(1))d\\ln d$. Every fixed positive Haar-average entanglement fidelity has the same leading cost as exact transposition. And with a fixed fraction fewer queries, the optimal fidelity decays polynomially in $d$. We express the optimal fidelity after $n$ queries as a maximum over probability flows on Bratteli diagram.",
+   "pdf_url": "https://arxiv.org/pdf/2612.51182v1",
+   "added": "2027-01-01",
+   "page_people": [
+    [
+     "Dmitry Grinko",
+     "Postdocs",
+     "active",
+     "",
+     "dmitry_grinko.jpg",
+     9755
+    ],
+    [
+     "Maris Ozols",
+     "Senior Researchers",
+     "active",
+     "",
+     "maris_ozols.jpg",
+     169475
+    ]
+   ]
+  },
+  {
+   "id": "2612.51078v1",
+   "link": "https://arxiv.org/abs/2612.51078",
+   "title": "Quantum Schur transform for the partition algebra",
+   "authors": [
+    {
+     "name": "Dmitry Grinko",
+     "person": "Dmitry Grinko"
+    },
+    {
+     "name": "Maris Ozols",
+     "person": "Maris Ozols"
+    }
+   ],
+   "qusoft_authors": [
+    "Dmitry Grinko",
+    "Maris Ozols"
+   ],
+   "submitted": "2026-12-31 18:25:43",
+   "revision": "2026-12-31 18:25:43",
+   "categories": [
+    "quant-ph",
+    "cs.DS",
+    "math-ph",
+    "math.RT"
+   ],
+   "abstract": "Schur-Weyl duality pairs the action of the unitary group on $n$ qudits with the permutations of the qudits, and the quantum Schur transform is the change of basis that separates them. This transform is a foundational primitive in quantum information and quantum algorithms. We study the analogous duality for the symmetric group $S_d$ that permutes the $d$ basis states of every qudit simultaneously, whose commutant on $(\\mathbb{C}^d)^{\\otimes n}$ is the image of the partition algebra $P_n(d)$. Our first result is a quantum Clebsch-Gordan transform that couples any irreducible representation of $S_d$ to its defining representation on $\\mathbb{C}^d$. It labels multiplicities by removable cells of the input Young diagram and uses $\\widetilde{O}(d^{3/2})$ gates. Our second result is the Schur transform for $S_d$ and $P_n(d)$, which maps a word of $n$ letters to a standard Young tableau, on which $S_d$ acts, and a vacillating tableau, on which $P_n(d)$ acts. A cascade of Clebsch-Gordan transforms implements it with $\\widetilde{O}(nd^{3/2})$ gates, and for large alphabets a second circuit on compressed tableaux uses $\\widetilde{O}(n^3)$ gates, where $\\widetilde{O}$ hides polylogarithmic factors.",
+   "pdf_url": "https://arxiv.org/pdf/2612.51078v1",
+   "added": "2027-01-01",
+   "page_people": [
+    [
+     "Dmitry Grinko",
+     "Postdocs",
+     "active",
+     "",
+     "dmitry_grinko.jpg",
+     9755
+    ],
+    [
+     "Maris Ozols",
+     "Senior Researchers",
+     "active",
+     "",
+     "maris_ozols.jpg",
+     169475
+    ]
+   ]
+  },
   {
    "id": "2612.49065v1",
    "link": "https://arxiv.org/abs/2612.49065",
